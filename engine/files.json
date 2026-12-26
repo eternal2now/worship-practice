@@ -1,0 +1,132 @@
+[
+ {
+  "url": "engine/chord_chars.json",
+  "size": 131074,
+  "v": "0289c408a5"
+ },
+ {
+  "url": "engine/homr.zip",
+  "size": 129532,
+  "v": "c645d380e9"
+ },
+ {
+  "url": "engine/models/chord_rec.onnx",
+  "size": 21234383,
+  "v": "41cc515e2a"
+ },
+ {
+  "url": "engine/models/decoder_pytorch_model_617-b37c78a93962ecd3b4d64c17c1e4e9452e695497.onnx",
+  "size": 47357593,
+  "v": "b0dec3a21f"
+ },
+ {
+  "url": "engine/models/encoder_pytorch_model_617-b37c78a93962ecd3b4d64c17c1e4e9452e695497.onnx",
+  "size": 52827838,
+  "v": "e83f8e12cd"
+ },
+ {
+  "url": "engine/models/numbers_v1.onnx",
+  "size": 14226192,
+  "v": "331905c412"
+ },
+ {
+  "url": "engine/models/segnet_308-3296ccd40960f90ca6ab9c035cca945675d30a0f.onnx",
+  "size": 57311361,
+  "v": "1967eb99a4"
+ },
+ {
+  "url": "engine/models/staff_pieces_h1-165e413e0edb2d8d2486e2bface8f345e6641ec9.onnx",
+  "size": 1378747,
+  "v": "c3396c6ef5"
+ },
+ {
+  "url": "engine/models/staff_relations_pdmx2-cc40992a36690003f7ed2bebe197016f19242fa6.onnx",
+  "size": 1573197,
+  "v": "89af3ace5b"
+ },
+ {
+  "url": "engine/omr_extra.py",
+  "size": 20210,
+  "v": "bbaa1d977d"
+ },
+ {
+  "url": "engine/ort/ort-wasm-simd-threaded.mjs",
+  "size": 24738,
+  "v": "094649cf3d"
+ },
+ {
+  "url": "engine/ort/ort-wasm-simd-threaded.wasm",
+  "size": 14848852,
+  "v": "b8178b4acd"
+ },
+ {
+  "url": "engine/ort/ort.wasm.min.mjs",
+  "size": 53725,
+  "v": "8716ad5e5d"
+ },
+ {
+  "url": "engine/ort_shim.py",
+  "size": 2219,
+  "v": "337d3f26b9"
+ },
+ {
+  "url": "engine/pyodide/numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+  "size": 2960568,
+  "v": "ec6f8e5494"
+ },
+ {
+  "url": "engine/pyodide/opencv_python-4.11.0.86-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+  "size": 10675764,
+  "v": "88236ee461"
+ },
+ {
+  "url": "engine/pyodide/pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+  "size": 1037806,
+  "v": "b6f675f3ae"
+ },
+ {
+  "url": "engine/pyodide/pyodide-lock.json",
+  "size": 119077,
+  "v": "62a55379b8"
+ },
+ {
+  "url": "engine/pyodide/pyodide.asm.mjs",
+  "size": 1250259,
+  "v": "4905311ae5"
+ },
+ {
+  "url": "engine/pyodide/pyodide.asm.wasm",
+  "size": 9597892,
+  "v": "7d0467b628"
+ },
+ {
+  "url": "engine/pyodide/pyodide.mjs",
+  "size": 17758,
+  "v": "1ffbcb2aa9"
+ },
+ {
+  "url": "engine/pyodide/python_stdlib.zip",
+  "size": 2545550,
+  "v": "5f5d83c6c9"
+ },
+ {
+  "url": "engine/pyodide/typing_extensions-4.15.0-py3-none-any.whl",
+  "size": 44613,
+  "v": "a027f08e4c"
+ },
+ {
+  "url": "engine/tess/kor.traineddata",
+  "size": 12528128,
+  "v": "d8c2a0d599"
+ },
+ {
+  "url": "engine/tess/tesseract-core-simd-lstm.wasm.js",
+  "size": 3899472,
+  "v": "0aa3904869"
+ },
+ {
+  "url": "engine/tess/worker.min.js",
+  "size": 111307,
+  "v": "fcdfc690d7"
+ }
+]
